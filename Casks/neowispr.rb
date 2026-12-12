@@ -1,6 +1,6 @@
 cask "neowispr" do
-  version "0.3.5,223"
-  sha256 "d404d07e97b8b3afb07fae3e1e4ab9d0cbe5ad24a3175b163300a48a069c4efa"
+  version "0.4.2,247"
+  sha256 "a00d6081c7982e180d36d805d868fc7817ee2e762ab0d31d7693cae87e8e4d9a"
 
   url "https://neowispr.app/NeoWispr.dmg?v=#{version.csv.first}-build#{version.csv.second}"
   name "NeoWispr"
@@ -12,8 +12,8 @@ cask "neowispr" do
     strategy :sparkle
   end
 
-  depends_on macos: :sonoma
   depends_on arch: :arm64
+  depends_on macos: :sonoma
 
   app "NeoWispr.app"
 
