@@ -1,6 +1,6 @@
 cask "neowispr" do
-  version "0.7.0,392"
-  sha256 "aa57a58740314478e77560d8fd80fed28dcc0b43d6f228c9fa01bf01dff3c52d"
+  version "0.7.1,412"
+  sha256 "2695d762adfa88b62777e1988bd8569d0532545ce4b3d9e7bf8cee224b7f8b34"
 
   url "https://neowispr.app/NeoWispr.dmg?v=#{version.csv.first}-build#{version.csv.second}"
   name "NeoWispr"
